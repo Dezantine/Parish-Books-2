@@ -1,0 +1,7 @@
+{
+  "name": "ParishBooks 2",
+  "description": "A production-ready Church Finance Management System designed for African churches, prioritizing simplicity, transparency, and trust.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
